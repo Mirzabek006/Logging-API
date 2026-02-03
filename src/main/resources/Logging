@@ -1,0 +1,21 @@
+Logging - bu dasturda muhim ma'lumotlarni (masalan ,xabarlar ,xatolar.holatlar)maxsus faylga yoki
+konsolga yozish jarayoni. U quyidagi maqsadlarda ishlatiladi.
+Xatolarni aniqlash:Dasturda xato yuzaga kelganda uning sababini aniqlash
+Monitoring:Dastur real vaqtda qanday ishlayotganini kuzatish.
+Audit:Foydalanuvchi harakatlarini yoki tizim o'zgartirishlarni
+Debugging:Kodni tahlil qilish va muamollarni topish.
+
+Logging java 1.4 versiyasida logging uchun rasmiy API sifatida java.util.logging
+imkoniyatlarini taqdim etadi, bu esa tashqi kutubxonalarga ehtiyoj sezmasdan loggingni amalga
+oshirishga yordam beradi.JUL oddiy ,lekin moslashuvchan tuzilishga ega bo'lib ,loglarni konsolga ,faylga
+yoki boshqa joylarga yozishini qo'llab-quvvatlaydi.
+Asosiy xususiyatlari:
+Log darajalari (levels) mavjud.
+Log xabarlarini turli joylarga yo'naltirish uchun handlerlar.
+Konfiguratsiya fayllari orqali sozlash imkoniyati.
+Oddiy va kichik loyihalar uchun yetarli funksionallik.
+
+1.Logger class'i -Log xabarlarini yaratish va yuborish uchun asosiy class.Har bir class yoki modul uchun
+alohida Logger obyekti ishlatiladi.
+
+Qanday yaratiladi:Logger.getLogger(String name) statik metodi orqali.
